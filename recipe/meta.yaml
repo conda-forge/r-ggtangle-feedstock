@@ -3,7 +3,7 @@
 
 package:
   name: r-ggtangle
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 080c34baf02f8c0c74ace108d00a8a1e2e4d7ff548e93e3933512886df5eb196
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
